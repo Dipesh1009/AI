@@ -1,0 +1,14 @@
+keras
+matplotlib
+numpy
+onnx
+onnxruntime
+pandas
+Pillow
+PyYAML
+qqdm
+scipy
+tensorflow
+tf2onnx
+tqdm
+ultralytics
